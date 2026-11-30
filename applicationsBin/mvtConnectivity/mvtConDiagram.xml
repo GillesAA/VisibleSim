@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (X11; Linux x86_64; rv:139.0) Gecko/20100101 Firefox/139.0" version="27.2.0">
+  <diagram name="Distributed Algorithm Flow" id="j-dL39YdDMgU2oVq2Ti5">
+    <mxGraphModel dx="2513" dy="1100" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="dZjLBEGeKnUaTO4JoYO4-37" value="startup()" style="ellipse;whiteSpace=wrap;html=1;fillColor=#add8e6;" vertex="1" parent="1">
+          <mxGeometry x="143.5" y="30" width="100" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="dZjLBEGeKnUaTO4JoYO4-85" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="dZjLBEGeKnUaTO4JoYO4-39" target="dZjLBEGeKnUaTO4JoYO4-40">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dZjLBEGeKnUaTO4JoYO4-86" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="dZjLBEGeKnUaTO4JoYO4-39" target="dZjLBEGeKnUaTO4JoYO4-40">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dZjLBEGeKnUaTO4JoYO4-99" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="dZjLBEGeKnUaTO4JoYO4-39" target="dZjLBEGeKnUaTO4JoYO4-47">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="60" y="960" as="targetPoint" />
+            <Array as="points">
+              <mxPoint y="185" />
+              <mxPoint y="920" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dZjLBEGeKnUaTO4JoYO4-100" value="All free neighboring positions were visited" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="dZjLBEGeKnUaTO4JoYO4-99">
+          <mxGeometry x="-0.0242" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dZjLBEGeKnUaTO4JoYO4-39" value="Loop over all free neighbor positions (pos)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#add8e6;" vertex="1" parent="1">
+          <mxGeometry x="88.5" y="150" width="210" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="dZjLBEGeKnUaTO4JoYO4-89" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="dZjLBEGeKnUaTO4JoYO4-40" target="dZjLBEGeKnUaTO4JoYO4-43">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dZjLBEGeKnUaTO4JoYO4-90" value="Legal" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="dZjLBEGeKnUaTO4JoYO4-89">
+          <mxGeometry x="-0.2764" y="-3" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dZjLBEGeKnUaTO4JoYO4-40" value="If: Pos is legal?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffff99;" vertex="1" parent="1">
+          <mxGeometry x="103.5" y="280" width="180" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="dZjLBEGeKnUaTO4JoYO4-43" value="Loop over all free neighbor positions (pos1)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#add8e6;" vertex="1" parent="1">
+          <mxGeometry x="93.5" y="410" width="200" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="dZjLBEGeKnUaTO4JoYO4-92" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="dZjLBEGeKnUaTO4JoYO4-44" target="dZjLBEGeKnUaTO4JoYO4-43">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="289" y="595" />
+              <mxPoint x="440" y="595" />
+              <mxPoint x="440" y="440" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dZjLBEGeKnUaTO4JoYO4-97" value="Not legal or no pivot link" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="dZjLBEGeKnUaTO4JoYO4-92">
+          <mxGeometry x="-0.0694" y="-2" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dZjLBEGeKnUaTO4JoYO4-94" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="dZjLBEGeKnUaTO4JoYO4-44" target="dZjLBEGeKnUaTO4JoYO4-46">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dZjLBEGeKnUaTO4JoYO4-44" value="&lt;div&gt;If: pos1 is legal&lt;/div&gt;&lt;div&gt;and a valid pivot link between this position&amp;nbsp;&lt;/div&gt;&lt;div&gt;pos and pos1 exists&lt;/div&gt;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffff99;" vertex="1" parent="1">
+          <mxGeometry x="50" y="540" width="287" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="dZjLBEGeKnUaTO4JoYO4-96" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="dZjLBEGeKnUaTO4JoYO4-46" target="dZjLBEGeKnUaTO4JoYO4-39">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="680" y="180" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="520" y="770" />
+              <mxPoint x="520" y="185" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dZjLBEGeKnUaTO4JoYO4-106" value="Next free neighbor position" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="dZjLBEGeKnUaTO4JoYO4-96">
+          <mxGeometry x="0.1" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dZjLBEGeKnUaTO4JoYO4-46" value="Add pos1 to graphEdges as a value to the key pos" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#add8e6;" vertex="1" parent="1">
+          <mxGeometry x="93.5" y="740" width="200" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="dZjLBEGeKnUaTO4JoYO4-47" value="Send FPCheckMessage containing the graphEdges created as neighGraph" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffcc99;" vertex="1" parent="1">
+          <mxGeometry x="113.5" y="890" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="dZjLBEGeKnUaTO4JoYO4-48" value="FPCheckMessage::neighGraph" style="ellipse;whiteSpace=wrap;html=1;fillColor=#90ee90;" vertex="1" parent="1">
+          <mxGeometry x="621.25" y="30" width="210" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="dZjLBEGeKnUaTO4JoYO4-49" value="Loop over all graphEdge keys" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#90ee90;" vertex="1" parent="1">
+          <mxGeometry x="626.25" y="130" width="200" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="dZjLBEGeKnUaTO4JoYO4-101" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="dZjLBEGeKnUaTO4JoYO4-50" target="dZjLBEGeKnUaTO4JoYO4-54">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dZjLBEGeKnUaTO4JoYO4-103" value="Yes" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="dZjLBEGeKnUaTO4JoYO4-101">
+          <mxGeometry x="-0.4839" y="-2" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dZjLBEGeKnUaTO4JoYO4-102" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="dZjLBEGeKnUaTO4JoYO4-50" target="dZjLBEGeKnUaTO4JoYO4-49">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="861.25" y="265" />
+              <mxPoint x="861.25" y="160" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dZjLBEGeKnUaTO4JoYO4-104" value="No" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="dZjLBEGeKnUaTO4JoYO4-102">
+          <mxGeometry x="-0.0521" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dZjLBEGeKnUaTO4JoYO4-50" value="&lt;div&gt;If: neighGraph contains pos as&amp;nbsp;&lt;/div&gt;&lt;div&gt;a key?&lt;/div&gt;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffff99;" vertex="1" parent="1">
+          <mxGeometry x="610" y="220" width="231.25" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="dZjLBEGeKnUaTO4JoYO4-105" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="dZjLBEGeKnUaTO4JoYO4-54" target="dZjLBEGeKnUaTO4JoYO4-49">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="911.25" y="390" />
+              <mxPoint x="911.25" y="160" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dZjLBEGeKnUaTO4JoYO4-107" value="Next key in graphEdges" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="dZjLBEGeKnUaTO4JoYO4-105">
+          <mxGeometry x="-0.0066" y="-2" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dZjLBEGeKnUaTO4JoYO4-54" value="Add pos to result" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#90ee90;" vertex="1" parent="1">
+          <mxGeometry x="635.63" y="360" width="180" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="dZjLBEGeKnUaTO4JoYO4-57" value="If result empty → set RED, log" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffcc99;" vertex="1" parent="1">
+          <mxGeometry x="616.25" y="510" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="dZjLBEGeKnUaTO4JoYO4-58" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="dZjLBEGeKnUaTO4JoYO4-37" target="dZjLBEGeKnUaTO4JoYO4-39">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="158.5" y="120" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="193.5" y="90" />
+              <mxPoint x="193.5" y="150" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dZjLBEGeKnUaTO4JoYO4-59" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;" edge="1" parent="1" source="dZjLBEGeKnUaTO4JoYO4-39" target="dZjLBEGeKnUaTO4JoYO4-40">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dZjLBEGeKnUaTO4JoYO4-60" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="dZjLBEGeKnUaTO4JoYO4-40" target="dZjLBEGeKnUaTO4JoYO4-39">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="698.5" y="290" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="348.5" y="310" />
+              <mxPoint x="348.5" y="185" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dZjLBEGeKnUaTO4JoYO4-87" value="Not legal" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="dZjLBEGeKnUaTO4JoYO4-60">
+          <mxGeometry x="-0.1631" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dZjLBEGeKnUaTO4JoYO4-63" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;" edge="1" parent="1" source="dZjLBEGeKnUaTO4JoYO4-43" target="dZjLBEGeKnUaTO4JoYO4-44">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dZjLBEGeKnUaTO4JoYO4-66" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;" edge="1" parent="1" source="dZjLBEGeKnUaTO4JoYO4-48" target="dZjLBEGeKnUaTO4JoYO4-49">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dZjLBEGeKnUaTO4JoYO4-67" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;" edge="1" parent="1" source="dZjLBEGeKnUaTO4JoYO4-49" target="dZjLBEGeKnUaTO4JoYO4-50">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dZjLBEGeKnUaTO4JoYO4-71" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;" edge="1" parent="1" source="dZjLBEGeKnUaTO4JoYO4-54" target="dZjLBEGeKnUaTO4JoYO4-57">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

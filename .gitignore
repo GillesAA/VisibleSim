@@ -88,7 +88,7 @@ TAGS
 
 # CMake files
 applicationsSrc/*/cmake-build-debug/
-applicationsSrc/*/.idea/*.mp4
+applicationsSrc/*/.idea/
 *.mov
 *.zip
 *.tar.gz
@@ -97,3 +97,11 @@ applicationsSrc/*/.idea/*.mp4
 *.pth
 *.onnx
 large_data/
+episode_outcomes_*.csv
+eval_logs.monitor.csv
+monitor*.csv
+logs/
+
+# Python bytecode
+__pycache__/
+*.pyc

@@ -1,0 +1,1350 @@
+<world gridSize="76,76,78" windowSize="1920,1080">
+    <camera target="400.094,28.5532,24.446" directionSpherical="12.6051,38.4338,480" angle="50" near="1" far="3000" />
+    <spotlight target="60,30,10" directionSpherical="-2.50448e-06,40,1000" angle="56" />
+    <blockList blockSize="10,10,10">
+        <block position="39,35,4" color="" orientation="0" />
+        <block position="43,31,4" color="" orientation="0" />
+        <block position="39,27,4" color="" orientation="0" />
+        <block position="47,27,4" color="" orientation="0" />
+        <block position="35,31,4" color="" orientation="0" />
+        <block position="31,27,4" color="" orientation="0" />
+        <block position="47,35,4" color="" orientation="0" />
+        <block position="43,39,4" color="" orientation="0" />
+        <block position="47,43,4" color="" orientation="0" />
+        <block position="31,35,4" color="" orientation="0" />
+        <block position="35,39,4" color="" orientation="0" />
+        <block position="39,43,4" color="" orientation="0" />
+        <block position="31,43,4" color="" orientation="0" />
+        <block position="31,27,0" color=" " orientation="0" />
+        <block position="31,27,1" color=" " orientation="0" />
+        <block position="30,27,1" color=" " orientation="0" />
+        <block position="31,26,1" color=" " orientation="0" />
+        <block position="30,26,1" color=" " orientation="0" />
+        <block position="31,27,2" color=" " orientation="0" />
+        <block position="31,27,3" color=" " orientation="0" />
+        <block position="30,27,3" color=" " orientation="0" />
+        <block position="31,26,3" color=" " orientation="0" />
+        <block position="30,26,3" color=" " orientation="0" />
+        <block position="39,27,0" color=" " orientation="0" />
+        <block position="39,27,1" color=" " orientation="0" />
+        <block position="38,27,1" color=" " orientation="0" />
+        <block position="39,26,1" color=" " orientation="0" />
+        <block position="38,26,1" color=" " orientation="0" />
+        <block position="39,27,2" color=" " orientation="0" />
+        <block position="39,27,3" color=" " orientation="0" />
+        <block position="38,27,3" color=" " orientation="0" />
+        <block position="39,26,3" color=" " orientation="0" />
+        <block position="38,26,3" color=" " orientation="0" />
+        <block position="47,27,0" color=" " orientation="0" />
+        <block position="47,27,1" color=" " orientation="0" />
+        <block position="46,27,1" color=" " orientation="0" />
+        <block position="47,26,1" color=" " orientation="0" />
+        <block position="46,26,1" color=" " orientation="0" />
+        <block position="47,27,2" color=" " orientation="0" />
+        <block position="47,27,3" color=" " orientation="0" />
+        <block position="46,27,3" color=" " orientation="0" />
+        <block position="47,26,3" color=" " orientation="0" />
+        <block position="46,26,3" color=" " orientation="0" />
+        <block position="35,31,0" color=" " orientation="0" />
+        <block position="35,31,1" color=" " orientation="0" />
+        <block position="34,31,1" color=" " orientation="0" />
+        <block position="35,30,1" color=" " orientation="0" />
+        <block position="34,30,1" color=" " orientation="0" />
+        <block position="35,31,2" color=" " orientation="0" />
+        <block position="35,31,3" color=" " orientation="0" />
+        <block position="34,31,3" color=" " orientation="0" />
+        <block position="35,30,3" color=" " orientation="0" />
+        <block position="34,30,3" color=" " orientation="0" />
+        <block position="43,31,0" color=" " orientation="0" />
+        <block position="43,31,1" color=" " orientation="0" />
+        <block position="42,31,1" color=" " orientation="0" />
+        <block position="43,30,1" color=" " orientation="0" />
+        <block position="42,30,1" color=" " orientation="0" />
+        <block position="43,31,2" color=" " orientation="0" />
+        <block position="43,31,3" color=" " orientation="0" />
+        <block position="42,31,3" color=" " orientation="0" />
+        <block position="43,30,3" color=" " orientation="0" />
+        <block position="42,30,3" color=" " orientation="0" />
+        <block position="31,35,0" color=" " orientation="0" />
+        <block position="31,35,1" color=" " orientation="0" />
+        <block position="30,35,1" color=" " orientation="0" />
+        <block position="31,34,1" color=" " orientation="0" />
+        <block position="30,34,1" color=" " orientation="0" />
+        <block position="31,35,2" color=" " orientation="0" />
+        <block position="31,35,3" color=" " orientation="0" />
+        <block position="30,35,3" color=" " orientation="0" />
+        <block position="31,34,3" color=" " orientation="0" />
+        <block position="30,34,3" color=" " orientation="0" />
+        <block position="39,35,0" color=" " orientation="0" />
+        <block position="39,35,1" color=" " orientation="0" />
+        <block position="38,35,1" color=" " orientation="0" />
+        <block position="39,34,1" color=" " orientation="0" />
+        <block position="38,34,1" color=" " orientation="0" />
+        <block position="39,35,2" color=" " orientation="0" />
+        <block position="39,35,3" color=" " orientation="0" isfree="true"/>
+        <block position="38,35,3" color=" " orientation="0" />
+        <block position="39,34,3" color=" " orientation="0" />
+        <block position="38,34,3" color=" " orientation="0" />
+        <block position="47,35,0" color=" " orientation="0" />
+        <block position="47,35,1" color=" " orientation="0" />
+        <block position="46,35,1" color=" " orientation="0" />
+        <block position="47,34,1" color=" " orientation="0" />
+        <block position="46,34,1" color=" " orientation="0" />
+        <block position="47,35,2" color=" " orientation="0" />
+        <block position="47,35,3" color=" " orientation="0" />
+        <block position="46,35,3" color=" " orientation="0" />
+        <block position="47,34,3" color=" " orientation="0" />
+        <block position="46,34,3" color=" " orientation="0" />
+        <block position="35,39,0" color=" " orientation="0" />
+        <block position="35,39,1" color=" " orientation="0" />
+        <block position="34,39,1" color=" " orientation="0" />
+        <block position="35,38,1" color=" " orientation="0" />
+        <block position="34,38,1" color=" " orientation="0" />
+        <block position="35,39,2" color=" " orientation="0" />
+        <block position="35,39,3" color=" " orientation="0" />
+        <block position="34,39,3" color=" " orientation="0" />
+        <block position="35,38,3" color=" " orientation="0" />
+        <block position="34,38,3" color=" " orientation="0" />
+        <block position="43,39,0" color=" " orientation="0" />
+        <block position="43,39,1" color=" " orientation="0" />
+        <block position="42,39,1" color=" " orientation="0" />
+        <block position="43,38,1" color=" " orientation="0" />
+        <block position="42,38,1" color=" " orientation="0" />
+        <block position="43,39,2" color=" " orientation="0" />
+        <block position="43,39,3" color=" " orientation="0" />
+        <block position="42,39,3" color=" " orientation="0" />
+        <block position="43,38,3" color=" " orientation="0" />
+        <block position="42,38,3" color=" " orientation="0" />
+        <block position="31,43,0" color=" " orientation="0" />
+        <block position="31,43,1" color=" " orientation="0" />
+        <block position="30,43,1" color=" " orientation="0" />
+        <block position="31,42,1" color=" " orientation="0" />
+        <block position="30,42,1" color=" " orientation="0" />
+        <block position="31,43,2" color=" " orientation="0" />
+        <block position="31,43,3" color=" " orientation="0" />
+        <block position="30,43,3" color=" " orientation="0" />
+        <block position="31,42,3" color=" " orientation="0" />
+        <block position="30,42,3" color=" " orientation="0" />
+        <block position="39,43,0" color=" " orientation="0" />
+        <block position="39,43,1" color=" " orientation="0" />
+        <block position="38,43,1" color=" " orientation="0" />
+        <block position="39,42,1" color=" " orientation="0" />
+        <block position="38,42,1" color=" " orientation="0" />
+        <block position="39,43,2" color=" " orientation="0" />
+        <block position="39,43,3" color=" " orientation="0" />
+        <block position="38,43,3" color=" " orientation="0" />
+        <block position="39,42,3" color=" " orientation="0" />
+        <block position="38,42,3" color=" " orientation="0" />
+        <block position="47,43,0" color=" " orientation="0" />
+        <block position="47,43,1" color=" " orientation="0" />
+        <block position="46,43,1" color=" " orientation="0" />
+        <block position="47,42,1" color=" " orientation="0" />
+        <block position="46,42,1" color=" " orientation="0" />
+        <block position="47,43,2" color=" " orientation="0" />
+        <block position="47,43,3" color=" " orientation="0" />
+        <block position="46,43,3" color=" " orientation="0" />
+        <block position="47,42,3" color=" " orientation="0" />
+        <block position="46,42,3" color=" " orientation="0" />
+        <block position="39,35,5" color="" orientation="8" />
+        <block position="38,35,5" color="" orientation="5" />
+        <block position="39,34,5" color="" orientation="9" />
+        <block position="38,34,5" color="" orientation="4" />
+        <block position="43,31,5" color="" orientation="8" />
+        <block position="42,31,5" color="" orientation="5" />
+        <block position="43,30,5" color="" orientation="9" />
+        <block position="42,30,5" color="" orientation="4" />
+        <block position="39,27,5" color="" orientation="8" />
+        <block position="38,27,5" color="" orientation="5" />
+        <block position="39,26,5" color="" orientation="9" />
+        <block position="38,26,5" color="" orientation="4" />
+        <block position="47,27,5" color="" orientation="8" />
+        <block position="46,27,5" color="" orientation="5" />
+        <block position="47,26,5" color="" orientation="9" />
+        <block position="46,26,5" color="" orientation="4" />
+        <block position="35,31,5" color="" orientation="8" />
+        <block position="34,31,5" color="" orientation="5" />
+        <block position="35,30,5" color="" orientation="9" />
+        <block position="34,30,5" color="" orientation="4" />
+        <block position="31,27,5" color="" orientation="8" />
+        <block position="30,27,5" color="" orientation="5" />
+        <block position="31,26,5" color="" orientation="9" />
+        <block position="30,26,5" color="" orientation="4" />
+        <block position="47,35,5" color="" orientation="8" />
+        <block position="46,35,5" color="" orientation="5" />
+        <block position="47,34,5" color="" orientation="9" />
+        <block position="46,34,5" color="" orientation="4" />
+        <block position="43,39,5" color="" orientation="8" />
+        <block position="42,39,5" color="" orientation="5" />
+        <block position="43,38,5" color="" orientation="9" />
+        <block position="42,38,5" color="" orientation="4" />
+        <block position="47,43,5" color="" orientation="8" />
+        <block position="46,43,5" color="" orientation="5" />
+        <block position="47,42,5" color="" orientation="9" />
+        <block position="46,42,5" color="" orientation="4" />
+        <block position="31,35,5" color="" orientation="8" />
+        <block position="30,35,5" color="" orientation="5" />
+        <block position="31,34,5" color="" orientation="9" />
+        <block position="30,34,5" color="" orientation="4" />
+        <block position="35,39,5" color="" orientation="8" />
+        <block position="34,39,5" color="" orientation="5" />
+        <block position="35,38,5" color="" orientation="9" />
+        <block position="34,38,5" color="" orientation="4" />
+        <block position="39,43,5" color="" orientation="8" />
+        <block position="38,43,5" color="" orientation="5" />
+        <block position="39,42,5" color="" orientation="9" />
+        <block position="38,42,5" color="" orientation="4" />
+        <block position="31,43,5" color="" orientation="8" />
+        <block position="30,43,5" color="" orientation="5" />
+        <block position="31,42,5" color="" orientation="9" />
+        <block position="30,42,5" color="" orientation="4" />
+        <block position="39,35,6" color="" orientation="5" />
+        <block position="43,31,6" color="" orientation="5" />
+        <block position="39,27,6" color="" orientation="5" />
+        <block position="47,27,6" color="" orientation="5" />
+        <block position="35,31,6" color="" orientation="5" />
+        <block position="31,27,6" color="" orientation="5" />
+        <block position="47,35,6" color="" orientation="5" />
+        <block position="43,39,6" color="" orientation="5" />
+        <block position="47,43,6" color="" orientation="5" />
+        <block position="31,35,6" color="" orientation="5" />
+        <block position="35,39,6" color="" orientation="5" />
+        <block position="39,43,6" color="" orientation="5" />
+        <block position="31,43,6" color="" orientation="5" />
+        <block position="39,35,7" color="" orientation="4" />
+        <block position="38,35,7" color="" orientation="11" />
+        <block position="39,34,7" color="" orientation="5" />
+        <block position="38,34,7" color="" orientation="10" />
+        <block position="43,31,7" color="" orientation="4" />
+        <block position="42,31,7" color="" orientation="11" />
+        <block position="43,30,7" color="" orientation="5" />
+        <block position="42,30,7" color="" orientation="10" />
+        <block position="39,27,7" color="" orientation="4" />
+        <block position="38,27,7" color="" orientation="11" />
+        <block position="39,26,7" color="" orientation="5" />
+        <block position="38,26,7" color="" orientation="10" />
+        <block position="47,27,7" color="" orientation="4" />
+        <block position="46,27,7" color="" orientation="11" />
+        <block position="47,26,7" color="" orientation="5" />
+        <block position="46,26,7" color="" orientation="10" />
+        <block position="35,31,7" color="" orientation="4" />
+        <block position="34,31,7" color="" orientation="11" />
+        <block position="35,30,7" color="" orientation="5" />
+        <block position="34,30,7" color="" orientation="10" />
+        <block position="31,27,7" color="" orientation="4" />
+        <block position="30,27,7" color="" orientation="11" />
+        <block position="31,26,7" color="" orientation="5" />
+        <block position="30,26,7" color="" orientation="10" />
+        <block position="47,35,7" color="" orientation="4" />
+        <block position="46,35,7" color="" orientation="11" />
+        <block position="47,34,7" color="" orientation="5" />
+        <block position="46,34,7" color="" orientation="10" />
+        <block position="43,39,7" color="" orientation="4" />
+        <block position="42,39,7" color="" orientation="11" />
+        <block position="43,38,7" color="" orientation="5" />
+        <block position="42,38,7" color="" orientation="10" />
+        <block position="47,43,7" color="" orientation="4" />
+        <block position="46,43,7" color="" orientation="11" />
+        <block position="47,42,7" color="" orientation="5" />
+        <block position="46,42,7" color="" orientation="10" />
+        <block position="31,35,7" color="" orientation="4" />
+        <block position="30,35,7" color="" orientation="11" />
+        <block position="31,34,7" color="" orientation="5" />
+        <block position="30,34,7" color="" orientation="10" />
+        <block position="35,39,7" color="" orientation="4" />
+        <block position="34,39,7" color="" orientation="11" />
+        <block position="35,38,7" color="" orientation="5" />
+        <block position="34,38,7" color="" orientation="10" />
+        <block position="39,43,7" color="" orientation="4" />
+        <block position="38,43,7" color="" orientation="11" />
+        <block position="39,42,7" color="" orientation="5" />
+        <block position="38,42,7" color="" orientation="10" />
+        <block position="31,43,7" color="" orientation="4" />
+        <block position="30,43,7" color="" orientation="11" />
+        <block position="31,42,7" color="" orientation="5" />
+        <block position="30,42,7" color="" orientation="10" />
+        <block position="39,35,8" color="" orientation="9" />
+        <block position="43,31,8" color="" orientation="9" />
+        <block position="39,27,8" color="" orientation="9" />
+        <block position="47,27,8" color="" orientation="9" />
+        <block position="35,31,8" color="" orientation="9" />
+        <block position="31,27,8" color="" orientation="9" />
+        <block position="47,35,8" color="" orientation="9" />
+        <block position="43,39,8" color="" orientation="9" />
+        <block position="47,43,8" color="" orientation="9" />
+        <block position="31,35,8" color="" orientation="9" />
+        <block position="35,39,8" color="" orientation="9" />
+        <block position="39,43,8" color="" orientation="9" />
+        <block position="31,43,8" color="" orientation="9" />
+        <block position="39,35,9" color="" orientation="8" />
+        <block position="38,35,9" color="" orientation="5" />
+        <block position="39,34,9" color="" orientation="9" />
+        <block position="38,34,9" color="" orientation="4" />
+        <block position="43,31,9" color="" orientation="8" />
+        <block position="42,31,9" color="" orientation="5" />
+        <block position="43,30,9" color="" orientation="9" />
+        <block position="42,30,9" color="" orientation="4" />
+        <block position="39,27,9" color="" orientation="8" />
+        <block position="38,27,9" color="" orientation="5" />
+        <block position="39,26,9" color="" orientation="9" />
+        <block position="38,26,9" color="" orientation="4" />
+        <block position="47,27,9" color="" orientation="8" />
+        <block position="46,27,9" color="" orientation="5" />
+        <block position="47,26,9" color="" orientation="9" />
+        <block position="46,26,9" color="" orientation="4" />
+        <block position="35,31,9" color="" orientation="8" />
+        <block position="34,31,9" color="" orientation="5" />
+        <block position="35,30,9" color="" orientation="9" />
+        <block position="34,30,9" color="" orientation="4" />
+        <block position="31,27,9" color="" orientation="8" />
+        <block position="30,27,9" color="" orientation="5" />
+        <block position="31,26,9" color="" orientation="9" />
+        <block position="30,26,9" color="" orientation="4" />
+        <block position="47,35,9" color="" orientation="8" />
+        <block position="46,35,9" color="" orientation="5" />
+        <block position="47,34,9" color="" orientation="9" />
+        <block position="46,34,9" color="" orientation="4" />
+        <block position="43,39,9" color="" orientation="8" />
+        <block position="42,39,9" color="" orientation="5" />
+        <block position="43,38,9" color="" orientation="9" />
+        <block position="42,38,9" color="" orientation="4" />
+        <block position="47,43,9" color="" orientation="8" />
+        <block position="46,43,9" color="" orientation="5" />
+        <block position="47,42,9" color="" orientation="9" />
+        <block position="46,42,9" color="" orientation="4" />
+        <block position="31,35,9" color="" orientation="8" />
+        <block position="30,35,9" color="" orientation="5" />
+        <block position="31,34,9" color="" orientation="9" />
+        <block position="30,34,9" color="" orientation="4" />
+        <block position="35,39,9" color="" orientation="8" />
+        <block position="34,39,9" color="" orientation="5" />
+        <block position="35,38,9" color="" orientation="9" />
+        <block position="34,38,9" color="" orientation="4" />
+        <block position="39,43,9" color="" orientation="8" />
+        <block position="38,43,9" color="" orientation="5" />
+        <block position="39,42,9" color="" orientation="9" />
+        <block position="38,42,9" color="" orientation="4" />
+        <block position="31,43,9" color="" orientation="8" />
+        <block position="30,43,9" color="" orientation="5" />
+        <block position="31,42,9" color="" orientation="9" />
+        <block position="30,42,9" color="" orientation="4" />
+        <block position="39,35,10" color="" orientation="5" />
+        <block position="43,31,10" color="" orientation="5" />
+        <block position="39,27,10" color="" orientation="5" />
+        <block position="47,27,10" color="" orientation="5" />
+        <block position="35,31,10" color="" orientation="5" />
+        <block position="31,27,10" color="" orientation="5" />
+        <block position="47,35,10" color="" orientation="5" />
+        <block position="43,39,10" color="" orientation="5" />
+        <block position="47,43,10" color="" orientation="5" />
+        <block position="31,35,10" color="" orientation="5" />
+        <block position="35,39,10" color="" orientation="5" />
+        <block position="39,43,10" color="" orientation="5" />
+        <block position="31,43,10" color="" orientation="5" />
+        <block position="39,35,11" color="" orientation="4" />
+        <block position="38,35,11" color="" orientation="11" />
+        <block position="39,34,11" color="" orientation="5" />
+        <block position="38,34,11" color="" orientation="10" />
+        <block position="43,31,11" color="" orientation="4" />
+        <block position="42,31,11" color="" orientation="11" />
+        <block position="43,30,11" color="" orientation="5" />
+        <block position="42,30,11" color="" orientation="10" />
+        <block position="39,27,11" color="" orientation="4" />
+        <block position="38,27,11" color="" orientation="11" />
+        <block position="39,26,11" color="" orientation="5" />
+        <block position="38,26,11" color="" orientation="10" />
+        <block position="47,27,11" color="" orientation="4" />
+        <block position="46,27,11" color="" orientation="11" />
+        <block position="47,26,11" color="" orientation="5" />
+        <block position="46,26,11" color="" orientation="10" />
+        <block position="35,31,11" color="" orientation="4" />
+        <block position="34,31,11" color="" orientation="11" />
+        <block position="35,30,11" color="" orientation="5" />
+        <block position="34,30,11" color="" orientation="10" />
+        <block position="31,27,11" color="" orientation="4" />
+        <block position="30,27,11" color="" orientation="11" />
+        <block position="31,26,11" color="" orientation="5" />
+        <block position="30,26,11" color="" orientation="10" />
+        <block position="47,35,11" color="" orientation="4" />
+        <block position="46,35,11" color="" orientation="11" />
+        <block position="47,34,11" color="" orientation="5" />
+        <block position="46,34,11" color="" orientation="10" />
+        <block position="43,39,11" color="" orientation="4" />
+        <block position="42,39,11" color="" orientation="11" />
+        <block position="43,38,11" color="" orientation="5" />
+        <block position="42,38,11" color="" orientation="10" />
+        <block position="47,43,11" color="" orientation="4" />
+        <block position="46,43,11" color="" orientation="11" />
+        <block position="47,42,11" color="" orientation="5" />
+        <block position="46,42,11" color="" orientation="10" />
+        <block position="31,35,11" color="" orientation="4" />
+        <block position="30,35,11" color="" orientation="11" />
+        <block position="31,34,11" color="" orientation="5" />
+        <block position="30,34,11" color="" orientation="10" />
+        <block position="35,39,11" color="" orientation="4" />
+        <block position="34,39,11" color="" orientation="11" />
+        <block position="35,38,11" color="" orientation="5" />
+        <block position="34,38,11" color="" orientation="10" />
+        <block position="39,43,11" color="" orientation="4" />
+        <block position="38,43,11" color="" orientation="11" />
+        <block position="39,42,11" color="" orientation="5" />
+        <block position="38,42,11" color="" orientation="10" />
+        <block position="31,43,11" color="" orientation="4" />
+        <block position="30,43,11" color="" orientation="11" />
+        <block position="31,42,11" color="" orientation="5" />
+        <block position="30,42,11" color="" orientation="10" />
+        <block position="39,35,12" color="" orientation="9" />
+        <block position="43,31,12" color="" orientation="9" />
+        <block position="39,27,12" color="" orientation="9" />
+        <block position="47,27,12" color="" orientation="9" />
+        <block position="35,31,12" color="" orientation="9" />
+        <block position="31,27,12" color="" orientation="9" />
+        <block position="47,35,12" color="" orientation="9" />
+        <block position="43,39,12" color="" orientation="9" />
+        <block position="47,43,12" color="" orientation="9" />
+        <block position="31,35,12" color="" orientation="9" />
+        <block position="35,39,12" color="" orientation="9" />
+        <block position="39,43,12" color="" orientation="9" />
+        <block position="31,43,12" color="" orientation="9" />
+        <block position="38,35,8" color="" orientation="0" />
+        <block position="39,36,8" color="" orientation="0" />
+        <block position="40,35,8" color="" orientation="6" />
+        <block position="39,34,8" color="" orientation="0" />
+        <block position="42,31,8" color="" orientation="0" />
+        <block position="43,32,8" color="" orientation="0" />
+        <block position="44,31,8" color="" orientation="6" />
+        <block position="43,30,8" color="" orientation="0" />
+        <block position="38,27,8" color="" orientation="0" />
+        <block position="39,28,8" color="" orientation="0" />
+        <block position="40,27,8" color="" orientation="6" />
+        <block position="39,26,8" color="" orientation="0" />
+        <block position="46,27,8" color="" orientation="0" />
+        <block position="47,28,8" color="" orientation="0" />
+        <block position="48,27,8" color="" orientation="6" />
+        <block position="47,26,8" color="" orientation="0" />
+        <block position="34,31,8" color="" orientation="0" />
+        <block position="35,32,8" color="" orientation="0" />
+        <block position="36,31,8" color="" orientation="6" />
+        <block position="35,30,8" color="" orientation="0" />
+        <block position="30,27,8" color="" orientation="0" />
+        <block position="31,28,8" color="" orientation="0" />
+        <block position="32,27,8" color="" orientation="6" />
+        <block position="31,26,8" color="" orientation="0" />
+        <block position="46,35,8" color="" orientation="0" />
+        <block position="47,36,8" color="" orientation="0" />
+        <block position="48,35,8" color="" orientation="6" />
+        <block position="47,34,8" color="" orientation="0" />
+        <block position="42,39,8" color="" orientation="0" />
+        <block position="43,40,8" color="" orientation="0" />
+        <block position="44,39,8" color="" orientation="6" />
+        <block position="43,38,8" color="" orientation="0" />
+        <block position="46,43,8" color="" orientation="0" />
+        <block position="47,44,8" color="" orientation="0" />
+        <block position="48,43,8" color="" orientation="6" />
+        <block position="47,42,8" color="" orientation="0" />
+        <block position="30,35,8" color="" orientation="0" />
+        <block position="31,36,8" color="" orientation="0" />
+        <block position="32,35,8" color="" orientation="6" />
+        <block position="31,34,8" color="" orientation="0" />
+        <block position="34,39,8" color="" orientation="0" />
+        <block position="35,40,8" color="" orientation="0" />
+        <block position="36,39,8" color="" orientation="6" />
+        <block position="35,38,8" color="" orientation="0" />
+        <block position="38,43,8" color="" orientation="0" />
+        <block position="39,44,8" color="" orientation="0" />
+        <block position="40,43,8" color="" orientation="6" />
+        <block position="39,42,8" color="" orientation="0" />
+        <block position="30,43,8" color="" orientation="0" />
+        <block position="31,44,8" color="" orientation="0" />
+        <block position="32,43,8" color="" orientation="6" />
+        <block position="31,42,8" color="" orientation="0" />
+        <block position="38,34,8" color="" orientation="11" />
+        <block position="42,30,8" color="" orientation="11" />
+        <block position="38,26,8" color="" orientation="11" />
+        <block position="46,26,8" color="" orientation="11" />
+        <block position="34,30,8" color="" orientation="11" />
+        <block position="30,26,8" color="" orientation="11" />
+        <block position="46,34,8" color="" orientation="11" />
+        <block position="42,38,8" color="" orientation="11" />
+        <block position="46,42,8" color="" orientation="11" />
+        <block position="30,34,8" color="" orientation="11" />
+        <block position="34,38,8" color="" orientation="11" />
+        <block position="38,42,8" color="" orientation="11" />
+        <block position="30,42,8" color="" orientation="11" />
+        <block position="38,36,8" color="" orientation="2" />
+        <block position="42,32,8" color="" orientation="2" />
+        <block position="38,28,8" color="" orientation="2" />
+        <block position="46,28,8" color="" orientation="2" />
+        <block position="34,32,8" color="" orientation="2" />
+        <block position="30,28,8" color="" orientation="2" />
+        <block position="46,36,8" color="" orientation="2" />
+        <block position="42,40,8" color="" orientation="2" />
+        <block position="46,44,8" color="" orientation="2" />
+        <block position="30,36,8" color="" orientation="2" />
+        <block position="34,40,8" color="" orientation="2" />
+        <block position="38,44,8" color="" orientation="2" />
+        <block position="30,44,8" color="" orientation="2" />
+        <block position="40,36,8" color="" orientation="11" />
+        <block position="44,32,8" color="" orientation="11" />
+        <block position="40,28,8" color="" orientation="11" />
+        <block position="48,28,8" color="" orientation="11" />
+        <block position="36,32,8" color="" orientation="11" />
+        <block position="32,28,8" color="" orientation="11" />
+        <block position="48,36,8" color="" orientation="11" />
+        <block position="44,40,8" color="" orientation="11" />
+        <block position="48,44,8" color="" orientation="11" />
+        <block position="32,36,8" color="" orientation="11" />
+        <block position="36,40,8" color="" orientation="11" />
+        <block position="40,44,8" color="" orientation="11" />
+        <block position="32,44,8" color="" orientation="11" />
+        <block position="40,34,8" color="" orientation="8" />
+        <block position="44,30,8" color="" orientation="8" />
+        <block position="40,26,8" color="" orientation="8" />
+        <block position="48,26,8" color="" orientation="8" />
+        <block position="36,30,8" color="" orientation="8" />
+        <block position="32,26,8" color="" orientation="8" />
+        <block position="48,34,8" color="" orientation="8" />
+        <block position="44,38,8" color="" orientation="8" />
+        <block position="48,42,8" color="" orientation="8" />
+        <block position="32,34,8" color="" orientation="8" />
+        <block position="36,38,8" color="" orientation="8" />
+        <block position="40,42,8" color="" orientation="8" />
+        <block position="32,42,8" color="" orientation="8" />
+        <block position="37,33,9" color="" orientation="1" />
+        <block position="41,29,9" color="" orientation="1" />
+        <block position="37,25,9" color="" orientation="1" />
+        <block position="45,25,9" color="" orientation="1" />
+        <block position="33,29,9" color="" orientation="1" />
+        <block position="29,25,9" color="" orientation="1" />
+        <block position="45,33,9" color="" orientation="1" />
+        <block position="41,37,9" color="" orientation="1" />
+        <block position="45,41,9" color="" orientation="1" />
+        <block position="29,33,9" color="" orientation="1" />
+        <block position="33,37,9" color="" orientation="1" />
+        <block position="37,41,9" color="" orientation="1" />
+        <block position="29,41,9" color="" orientation="1" />
+        <block position="37,36,9" color="" orientation="6" />
+        <block position="41,32,9" color="" orientation="6" />
+        <block position="37,28,9" color="" orientation="6" />
+        <block position="45,28,9" color="" orientation="6" />
+        <block position="33,32,9" color="" orientation="6" />
+        <block position="29,28,9" color="" orientation="6" />
+        <block position="45,36,9" color="" orientation="6" />
+        <block position="41,40,9" color="" orientation="6" />
+        <block position="45,44,9" color="" orientation="6" />
+        <block position="29,36,9" color="" orientation="6" />
+        <block position="33,40,9" color="" orientation="6" />
+        <block position="37,44,9" color="" orientation="6" />
+        <block position="29,44,9" color="" orientation="6" />
+        <block position="40,36,9" color="" orientation="1" />
+        <block position="44,32,9" color="" orientation="1" />
+        <block position="40,28,9" color="" orientation="1" />
+        <block position="48,28,9" color="" orientation="1" />
+        <block position="36,32,9" color="" orientation="1" />
+        <block position="32,28,9" color="" orientation="1" />
+        <block position="48,36,9" color="" orientation="1" />
+        <block position="44,40,9" color="" orientation="1" />
+        <block position="48,44,9" color="" orientation="1" />
+        <block position="32,36,9" color="" orientation="1" />
+        <block position="36,40,9" color="" orientation="1" />
+        <block position="40,44,9" color="" orientation="1" />
+        <block position="32,44,9" color="" orientation="1" />
+        <block position="40,33,9" color="" orientation="1" />
+        <block position="44,29,9" color="" orientation="1" />
+        <block position="40,25,9" color="" orientation="1" />
+        <block position="48,25,9" color="" orientation="1" />
+        <block position="36,29,9" color="" orientation="1" />
+        <block position="32,25,9" color="" orientation="1" />
+        <block position="48,33,9" color="" orientation="1" />
+        <block position="44,37,9" color="" orientation="1" />
+        <block position="48,41,9" color="" orientation="1" />
+        <block position="32,33,9" color="" orientation="1" />
+        <block position="36,37,9" color="" orientation="1" />
+        <block position="40,41,9" color="" orientation="1" />
+        <block position="32,41,9" color="" orientation="1" />
+        <block position="37,33,7" color="" orientation="6" />
+        <block position="41,29,7" color="" orientation="6" />
+        <block position="37,25,7" color="" orientation="6" />
+        <block position="45,25,7" color="" orientation="6" />
+        <block position="33,29,7" color="" orientation="6" />
+        <block position="29,25,7" color="" orientation="6" />
+        <block position="45,33,7" color="" orientation="6" />
+        <block position="41,37,7" color="" orientation="6" />
+        <block position="45,41,7" color="" orientation="6" />
+        <block position="29,33,7" color="" orientation="6" />
+        <block position="33,37,7" color="" orientation="6" />
+        <block position="37,41,7" color="" orientation="6" />
+        <block position="29,41,7" color="" orientation="6" />
+        <block position="37,36,7" color="" orientation="6" />
+        <block position="41,32,7" color="" orientation="6" />
+        <block position="37,28,7" color="" orientation="6" />
+        <block position="45,28,7" color="" orientation="6" />
+        <block position="33,32,7" color="" orientation="6" />
+        <block position="29,28,7" color="" orientation="6" />
+        <block position="45,36,7" color="" orientation="6" />
+        <block position="41,40,7" color="" orientation="6" />
+        <block position="45,44,7" color="" orientation="6" />
+        <block position="29,36,7" color="" orientation="6" />
+        <block position="33,40,7" color="" orientation="6" />
+        <block position="37,44,7" color="" orientation="6" />
+        <block position="29,44,7" color="" orientation="6" />
+        <block position="40,36,7" color="" orientation="6" />
+        <block position="44,32,7" color="" orientation="6" />
+        <block position="40,28,7" color="" orientation="6" />
+        <block position="48,28,7" color="" orientation="6" />
+        <block position="36,32,7" color="" orientation="6" />
+        <block position="32,28,7" color="" orientation="6" />
+        <block position="48,36,7" color="" orientation="6" />
+        <block position="44,40,7" color="" orientation="6" />
+        <block position="48,44,7" color="" orientation="6" />
+        <block position="32,36,7" color="" orientation="6" />
+        <block position="36,40,7" color="" orientation="6" />
+        <block position="40,44,7" color="" orientation="6" />
+        <block position="32,44,7" color="" orientation="6" />
+        <block position="37,33,8" color="" orientation="3" />
+        <block position="41,29,8" color="" orientation="3" />
+        <block position="37,25,8" color="" orientation="3" />
+        <block position="45,25,8" color="" orientation="3" />
+        <block position="33,29,8" color="" orientation="3" />
+        <block position="29,25,8" color="" orientation="3" />
+        <block position="45,33,8" color="" orientation="3" />
+        <block position="41,37,8" color="" orientation="3" />
+        <block position="45,41,8" color="" orientation="3" />
+        <block position="29,33,8" color="" orientation="3" />
+        <block position="33,37,8" color="" orientation="3" />
+        <block position="37,41,8" color="" orientation="3" />
+        <block position="29,41,8" color="" orientation="3" />
+        <block position="37,37,8" color="" orientation="10" />
+        <block position="41,33,8" color="" orientation="10" />
+        <block position="37,29,8" color="" orientation="10" />
+        <block position="45,29,8" color="" orientation="10" />
+        <block position="33,33,8" color="" orientation="10" />
+        <block position="29,29,8" color="" orientation="10" />
+        <block position="45,37,8" color="" orientation="10" />
+        <block position="41,41,8" color="" orientation="10" />
+        <block position="45,45,8" color="" orientation="10" />
+        <block position="29,37,8" color="" orientation="10" />
+        <block position="33,41,8" color="" orientation="10" />
+        <block position="37,45,8" color="" orientation="10" />
+        <block position="29,45,8" color="" orientation="10" />
+        <block position="40,37,8" color="" orientation="0" />
+        <block position="44,33,8" color="" orientation="0" />
+        <block position="40,29,8" color="" orientation="0" />
+        <block position="48,29,8" color="" orientation="0" />
+        <block position="36,33,8" color="" orientation="0" />
+        <block position="32,29,8" color="" orientation="0" />
+        <block position="48,37,8" color="" orientation="0" />
+        <block position="44,41,8" color="" orientation="0" />
+        <block position="48,45,8" color="" orientation="0" />
+        <block position="32,37,8" color="" orientation="0" />
+        <block position="36,41,8" color="" orientation="0" />
+        <block position="40,45,8" color="" orientation="0" />
+        <block position="32,45,8" color="" orientation="0" />
+        <block position="40,33,7" color="" orientation="0" />
+        <block position="44,29,7" color="" orientation="0" />
+        <block position="40,25,7" color="" orientation="0" />
+        <block position="48,25,7" color="" orientation="0" />
+        <block position="36,29,7" color="" orientation="0" />
+        <block position="32,25,7" color="" orientation="0" />
+        <block position="48,33,7" color="" orientation="0" />
+        <block position="44,37,7" color="" orientation="0" />
+        <block position="48,41,7" color="" orientation="0" />
+        <block position="32,33,7" color="" orientation="0" />
+        <block position="36,37,7" color="" orientation="0" />
+        <block position="40,41,7" color="" orientation="0" />
+        <block position="32,41,7" color="" orientation="0" />
+        <block position="38,33,8" color="" orientation="7" />
+        <block position="42,29,8" color="" orientation="7" />
+        <block position="38,25,8" color="" orientation="7" />
+        <block position="46,25,8" color="" orientation="7" />
+        <block position="34,29,8" color="" orientation="7" />
+        <block position="30,25,8" color="" orientation="7" />
+        <block position="46,33,8" color="" orientation="7" />
+        <block position="42,37,8" color="" orientation="7" />
+        <block position="46,41,8" color="" orientation="7" />
+        <block position="30,33,8" color="" orientation="7" />
+        <block position="34,37,8" color="" orientation="7" />
+        <block position="38,41,8" color="" orientation="7" />
+        <block position="30,41,8" color="" orientation="7" />
+        <block position="37,36,8" color="" orientation="1" />
+        <block position="41,32,8" color="" orientation="1" />
+        <block position="37,28,8" color="" orientation="1" />
+        <block position="45,28,8" color="" orientation="1" />
+        <block position="33,32,8" color="" orientation="1" />
+        <block position="29,28,8" color="" orientation="1" />
+        <block position="45,36,8" color="" orientation="1" />
+        <block position="41,40,8" color="" orientation="1" />
+        <block position="45,44,8" color="" orientation="1" />
+        <block position="29,36,8" color="" orientation="1" />
+        <block position="33,40,8" color="" orientation="1" />
+        <block position="37,44,8" color="" orientation="1" />
+        <block position="29,44,8" color="" orientation="1" />
+        <block position="41,36,8" color="" orientation="2" />
+        <block position="45,32,8" color="" orientation="2" />
+        <block position="41,28,8" color="" orientation="2" />
+        <block position="49,28,8" color="" orientation="2" />
+        <block position="37,32,8" color="" orientation="2" />
+        <block position="33,28,8" color="" orientation="2" />
+        <block position="49,36,8" color="" orientation="2" />
+        <block position="45,40,8" color="" orientation="2" />
+        <block position="49,44,8" color="" orientation="2" />
+        <block position="33,36,8" color="" orientation="2" />
+        <block position="37,40,8" color="" orientation="2" />
+        <block position="41,44,8" color="" orientation="2" />
+        <block position="33,44,8" color="" orientation="2" />
+        <block position="40,33,8" color="" orientation="1" />
+        <block position="44,29,8" color="" orientation="1" />
+        <block position="40,25,8" color="" orientation="1" />
+        <block position="48,25,8" color="" orientation="1" />
+        <block position="36,29,8" color="" orientation="1" />
+        <block position="32,25,8" color="" orientation="1" />
+        <block position="48,33,8" color="" orientation="1" />
+        <block position="44,37,8" color="" orientation="1" />
+        <block position="48,41,8" color="" orientation="1" />
+        <block position="32,33,8" color="" orientation="1" />
+        <block position="36,37,8" color="" orientation="1" />
+        <block position="40,41,8" color="" orientation="1" />
+        <block position="32,41,8" color="" orientation="1" />
+        <block position="37,34,8" color="" orientation="9" />
+        <block position="41,30,8" color="" orientation="9" />
+        <block position="37,26,8" color="" orientation="9" />
+        <block position="45,26,8" color="" orientation="9" />
+        <block position="33,30,8" color="" orientation="9" />
+        <block position="29,26,8" color="" orientation="9" />
+        <block position="45,34,8" color="" orientation="9" />
+        <block position="41,38,8" color="" orientation="9" />
+        <block position="45,42,8" color="" orientation="9" />
+        <block position="29,34,8" color="" orientation="9" />
+        <block position="33,38,8" color="" orientation="9" />
+        <block position="37,42,8" color="" orientation="9" />
+        <block position="29,42,8" color="" orientation="9" />
+        <block position="38,37,8" color="" orientation="3" />
+        <block position="42,33,8" color="" orientation="3" />
+        <block position="38,29,8" color="" orientation="3" />
+        <block position="46,29,8" color="" orientation="3" />
+        <block position="34,33,8" color="" orientation="3" />
+        <block position="30,29,8" color="" orientation="3" />
+        <block position="46,37,8" color="" orientation="3" />
+        <block position="42,41,8" color="" orientation="3" />
+        <block position="46,45,8" color="" orientation="3" />
+        <block position="30,37,8" color="" orientation="3" />
+        <block position="34,41,8" color="" orientation="3" />
+        <block position="38,45,8" color="" orientation="3" />
+        <block position="30,45,8" color="" orientation="3" />
+        <block position="41,34,8" color="" orientation="5" />
+        <block position="45,30,8" color="" orientation="5" />
+        <block position="41,26,8" color="" orientation="5" />
+        <block position="49,26,8" color="" orientation="5" />
+        <block position="37,30,8" color="" orientation="5" />
+        <block position="33,26,8" color="" orientation="5" />
+        <block position="49,34,8" color="" orientation="5" />
+        <block position="45,38,8" color="" orientation="5" />
+        <block position="49,42,8" color="" orientation="5" />
+        <block position="33,34,8" color="" orientation="5" />
+        <block position="37,38,8" color="" orientation="5" />
+        <block position="41,42,8" color="" orientation="5" />
+        <block position="33,42,8" color="" orientation="5" />
+        <block position="39,35,13" color="" orientation="2" />
+        <block position="38,35,13" color="" orientation="9" />
+        <block position="39,34,13" color="" orientation="3" />
+        <block position="38,34,13" color="" orientation="4" />
+        <block position="43,31,13" color="" orientation="2" />
+        <block position="42,31,13" color="" orientation="9" />
+        <block position="43,30,13" color="" orientation="3" />
+        <block position="42,30,13" color="" orientation="4" />
+        <block position="39,27,13" color="" orientation="2" />
+        <block position="38,27,13" color="" orientation="9" />
+        <block position="39,26,13" color="" orientation="3" />
+        <block position="38,26,13" color="" orientation="4" />
+        <block position="47,27,13" color="" orientation="2" />
+        <block position="46,27,13" color="" orientation="9" />
+        <block position="47,26,13" color="" orientation="3" />
+        <block position="46,26,13" color="" orientation="4" />
+        <block position="35,31,13" color="" orientation="2" />
+        <block position="34,31,13" color="" orientation="9" />
+        <block position="35,30,13" color="" orientation="3" />
+        <block position="34,30,13" color="" orientation="4" />
+        <block position="31,27,13" color="" orientation="2" />
+        <block position="30,27,13" color="" orientation="9" />
+        <block position="31,26,13" color="" orientation="3" />
+        <block position="30,26,13" color="" orientation="4" />
+        <block position="47,35,13" color="" orientation="2" />
+        <block position="46,35,13" color="" orientation="9" />
+        <block position="47,34,13" color="" orientation="3" />
+        <block position="46,34,13" color="" orientation="4" />
+        <block position="43,39,13" color="" orientation="2" />
+        <block position="42,39,13" color="" orientation="9" />
+        <block position="43,38,13" color="" orientation="3" />
+        <block position="42,38,13" color="" orientation="4" />
+        <block position="47,43,13" color="" orientation="2" />
+        <block position="46,43,13" color="" orientation="9" />
+        <block position="47,42,13" color="" orientation="3" />
+        <block position="46,42,13" color="" orientation="4" />
+        <block position="31,35,13" color="" orientation="2" />
+        <block position="30,35,13" color="" orientation="9" />
+        <block position="31,34,13" color="" orientation="3" />
+        <block position="30,34,13" color="" orientation="4" />
+        <block position="35,39,13" color="" orientation="2" />
+        <block position="34,39,13" color="" orientation="9" />
+        <block position="35,38,13" color="" orientation="3" />
+        <block position="34,38,13" color="" orientation="4" />
+        <block position="39,43,13" color="" orientation="2" />
+        <block position="38,43,13" color="" orientation="9" />
+        <block position="39,42,13" color="" orientation="3" />
+        <block position="38,42,13" color="" orientation="4" />
+        <block position="31,43,13" color="" orientation="2" />
+        <block position="30,43,13" color="" orientation="9" />
+        <block position="31,42,13" color="" orientation="3" />
+        <block position="30,42,13" color="" orientation="4" />
+        <block position="39,35,14" color="" orientation="11" />
+        <block position="43,31,14" color="" orientation="11" />
+        <block position="39,27,14" color="" orientation="11" />
+        <block position="47,27,14" color="" orientation="11" />
+        <block position="35,31,14" color="" orientation="11" />
+        <block position="31,27,14" color="" orientation="11" />
+        <block position="47,35,14" color="" orientation="11" />
+        <block position="43,39,14" color="" orientation="11" />
+        <block position="47,43,14" color="" orientation="11" />
+        <block position="31,35,14" color="" orientation="11" />
+        <block position="35,39,14" color="" orientation="11" />
+        <block position="39,43,14" color="" orientation="11" />
+        <block position="31,43,14" color="" orientation="11" />
+        <block position="39,35,15" color="" orientation="10" />
+        <block position="38,35,15" color="" orientation="3" />
+        <block position="39,34,15" color="" orientation="11" />
+        <block position="38,34,15" color="" orientation="10" />
+        <block position="43,31,15" color="" orientation="10" />
+        <block position="42,31,15" color="" orientation="3" />
+        <block position="43,30,15" color="" orientation="11" />
+        <block position="42,30,15" color="" orientation="10" />
+        <block position="39,27,15" color="" orientation="10" />
+        <block position="38,27,15" color="" orientation="3" />
+        <block position="39,26,15" color="" orientation="11" />
+        <block position="38,26,15" color="" orientation="10" />
+        <block position="47,27,15" color="" orientation="10" />
+        <block position="46,27,15" color="" orientation="3" />
+        <block position="47,26,15" color="" orientation="11" />
+        <block position="46,26,15" color="" orientation="10" />
+        <block position="35,31,15" color="" orientation="10" />
+        <block position="34,31,15" color="" orientation="3" />
+        <block position="35,30,15" color="" orientation="11" />
+        <block position="34,30,15" color="" orientation="10" />
+        <block position="31,27,15" color="" orientation="10" />
+        <block position="30,27,15" color="" orientation="3" />
+        <block position="31,26,15" color="" orientation="11" />
+        <block position="30,26,15" color="" orientation="10" />
+        <block position="47,35,15" color="" orientation="10" />
+        <block position="46,35,15" color="" orientation="3" />
+        <block position="47,34,15" color="" orientation="11" />
+        <block position="46,34,15" color="" orientation="10" />
+        <block position="43,39,15" color="" orientation="10" />
+        <block position="42,39,15" color="" orientation="3" />
+        <block position="43,38,15" color="" orientation="11" />
+        <block position="42,38,15" color="" orientation="10" />
+        <block position="47,43,15" color="" orientation="10" />
+        <block position="46,43,15" color="" orientation="3" />
+        <block position="47,42,15" color="" orientation="11" />
+        <block position="46,42,15" color="" orientation="10" />
+        <block position="31,35,15" color="" orientation="10" />
+        <block position="30,35,15" color="" orientation="3" />
+        <block position="31,34,15" color="" orientation="11" />
+        <block position="30,34,15" color="" orientation="10" />
+        <block position="35,39,15" color="" orientation="10" />
+        <block position="34,39,15" color="" orientation="3" />
+        <block position="35,38,15" color="" orientation="11" />
+        <block position="34,38,15" color="" orientation="10" />
+        <block position="39,43,15" color="" orientation="10" />
+        <block position="38,43,15" color="" orientation="3" />
+        <block position="39,42,15" color="" orientation="11" />
+        <block position="38,42,15" color="" orientation="10" />
+        <block position="31,43,15" color="" orientation="10" />
+        <block position="30,43,15" color="" orientation="3" />
+        <block position="31,42,15" color="" orientation="11" />
+        <block position="30,42,15" color="" orientation="10" />
+        <block position="39,35,16" color="" orientation="3" />
+        <block position="43,31,16" color="" orientation="3" />
+        <block position="39,27,16" color="" orientation="3" />
+        <block position="47,27,16" color="" orientation="3" />
+        <block position="35,31,16" color="" orientation="3" />
+        <block position="31,27,16" color="" orientation="3" />
+        <block position="47,35,16" color="" orientation="3" />
+        <block position="43,39,16" color="" orientation="3" />
+        <block position="47,43,16" color="" orientation="3" />
+        <block position="31,35,16" color="" orientation="3" />
+        <block position="35,39,16" color="" orientation="3" />
+        <block position="39,43,16" color="" orientation="3" />
+        <block position="31,43,16" color="" orientation="3" />
+        <block position="39,35,17" color="" orientation="2" />
+        <block position="38,35,17" color="" orientation="9" />
+        <block position="39,34,17" color="" orientation="3" />
+        <block position="38,34,17" color="" orientation="4" />
+        <block position="43,31,17" color="" orientation="2" />
+        <block position="42,31,17" color="" orientation="9" />
+        <block position="43,30,17" color="" orientation="3" />
+        <block position="42,30,17" color="" orientation="4" />
+        <block position="39,27,17" color="" orientation="2" />
+        <block position="38,27,17" color="" orientation="9" />
+        <block position="39,26,17" color="" orientation="3" />
+        <block position="38,26,17" color="" orientation="4" />
+        <block position="47,27,17" color="" orientation="2" />
+        <block position="46,27,17" color="" orientation="9" />
+        <block position="47,26,17" color="" orientation="3" />
+        <block position="46,26,17" color="" orientation="4" />
+        <block position="35,31,17" color="" orientation="2" />
+        <block position="34,31,17" color="" orientation="9" />
+        <block position="35,30,17" color="" orientation="3" />
+        <block position="34,30,17" color="" orientation="4" />
+        <block position="31,27,17" color="" orientation="2" />
+        <block position="30,27,17" color="" orientation="9" />
+        <block position="31,26,17" color="" orientation="3" />
+        <block position="30,26,17" color="" orientation="4" />
+        <block position="47,35,17" color="" orientation="2" />
+        <block position="46,35,17" color="" orientation="9" />
+        <block position="47,34,17" color="" orientation="3" />
+        <block position="46,34,17" color="" orientation="4" />
+        <block position="43,39,17" color="" orientation="2" />
+        <block position="42,39,17" color="" orientation="9" />
+        <block position="43,38,17" color="" orientation="3" />
+        <block position="42,38,17" color="" orientation="4" />
+        <block position="47,43,17" color="" orientation="2" />
+        <block position="46,43,17" color="" orientation="9" />
+        <block position="47,42,17" color="" orientation="3" />
+        <block position="46,42,17" color="" orientation="4" />
+        <block position="31,35,17" color="" orientation="2" />
+        <block position="30,35,17" color="" orientation="9" />
+        <block position="31,34,17" color="" orientation="3" />
+        <block position="30,34,17" color="" orientation="4" />
+        <block position="35,39,17" color="" orientation="2" />
+        <block position="34,39,17" color="" orientation="9" />
+        <block position="35,38,17" color="" orientation="3" />
+        <block position="34,38,17" color="" orientation="4" />
+        <block position="39,43,17" color="" orientation="2" />
+        <block position="38,43,17" color="" orientation="9" />
+        <block position="39,42,17" color="" orientation="3" />
+        <block position="38,42,17" color="" orientation="4" />
+        <block position="31,43,17" color="" orientation="2" />
+        <block position="30,43,17" color="" orientation="9" />
+        <block position="31,42,17" color="" orientation="3" />
+        <block position="30,42,17" color="" orientation="4" />
+        <block position="39,35,18" color="" orientation="11" />
+        <block position="43,31,18" color="" orientation="11" />
+        <block position="39,27,18" color="" orientation="11" />
+        <block position="47,27,18" color="" orientation="11" />
+        <block position="35,31,18" color="" orientation="11" />
+        <block position="31,27,18" color="" orientation="11" />
+        <block position="47,35,18" color="" orientation="11" />
+        <block position="43,39,18" color="" orientation="11" />
+        <block position="47,43,18" color="" orientation="11" />
+        <block position="31,35,18" color="" orientation="11" />
+        <block position="35,39,18" color="" orientation="11" />
+        <block position="39,43,18" color="" orientation="11" />
+        <block position="31,43,18" color="" orientation="11" />
+        <block position="39,35,19" color="" orientation="10" />
+        <block position="38,35,19" color="" orientation="3" />
+        <block position="39,34,19" color="" orientation="11" />
+        <block position="38,34,19" color="" orientation="10" />
+        <block position="43,31,19" color="" orientation="10" />
+        <block position="42,31,19" color="" orientation="3" />
+        <block position="43,30,19" color="" orientation="11" />
+        <block position="42,30,19" color="" orientation="10" />
+        <block position="39,27,19" color="" orientation="10" />
+        <block position="38,27,19" color="" orientation="3" />
+        <block position="39,26,19" color="" orientation="11" />
+        <block position="38,26,19" color="" orientation="10" />
+        <block position="47,27,19" color="" orientation="10" />
+        <block position="46,27,19" color="" orientation="3" />
+        <block position="47,26,19" color="" orientation="11" />
+        <block position="46,26,19" color="" orientation="10" />
+        <block position="35,31,19" color="" orientation="10" />
+        <block position="34,31,19" color="" orientation="3" />
+        <block position="35,30,19" color="" orientation="11" />
+        <block position="34,30,19" color="" orientation="10" />
+        <block position="31,27,19" color="" orientation="10" />
+        <block position="30,27,19" color="" orientation="3" />
+        <block position="31,26,19" color="" orientation="11" />
+        <block position="30,26,19" color="" orientation="10" />
+        <block position="47,35,19" color="" orientation="10" />
+        <block position="46,35,19" color="" orientation="3" />
+        <block position="47,34,19" color="" orientation="11" />
+        <block position="46,34,19" color="" orientation="10" />
+        <block position="43,39,19" color="" orientation="10" />
+        <block position="42,39,19" color="" orientation="3" />
+        <block position="43,38,19" color="" orientation="11" />
+        <block position="42,38,19" color="" orientation="10" />
+        <block position="47,43,19" color="" orientation="10" />
+        <block position="46,43,19" color="" orientation="3" />
+        <block position="47,42,19" color="" orientation="11" />
+        <block position="46,42,19" color="" orientation="10" />
+        <block position="31,35,19" color="" orientation="10" />
+        <block position="30,35,19" color="" orientation="3" />
+        <block position="31,34,19" color="" orientation="11" />
+        <block position="30,34,19" color="" orientation="10" />
+        <block position="35,39,19" color="" orientation="10" />
+        <block position="34,39,19" color="" orientation="3" />
+        <block position="35,38,19" color="" orientation="11" />
+        <block position="34,38,19" color="" orientation="10" />
+        <block position="39,43,19" color="" orientation="10" />
+        <block position="38,43,19" color="" orientation="3" />
+        <block position="39,42,19" color="" orientation="11" />
+        <block position="38,42,19" color="" orientation="10" />
+        <block position="31,43,19" color="" orientation="10" />
+        <block position="30,43,19" color="" orientation="3" />
+        <block position="31,42,19" color="" orientation="11" />
+        <block position="30,42,19" color="" orientation="10" />
+        <block position="39,35,20" color="" orientation="3" />
+        <block position="43,31,20" color="" orientation="3" />
+        <block position="39,27,20" color="" orientation="3" />
+        <block position="47,27,20" color="" orientation="3" />
+        <block position="35,31,20" color="" orientation="3" />
+        <block position="31,27,20" color="" orientation="3" />
+        <block position="47,35,20" color="" orientation="3" />
+        <block position="43,39,20" color="" orientation="3" />
+        <block position="47,43,20" color="" orientation="3" />
+        <block position="31,35,20" color="" orientation="3" />
+        <block position="35,39,20" color="" orientation="3" />
+        <block position="39,43,20" color="" orientation="3" />
+        <block position="31,43,20" color="" orientation="3" />
+        <block position="38,35,16" color="" orientation="0" />
+        <block position="39,36,16" color="" orientation="7" />
+        <block position="40,35,16" color="" orientation="7" />
+        <block position="39,34,16" color="" orientation="1" />
+        <block position="42,31,16" color="" orientation="0" />
+        <block position="43,32,16" color="" orientation="7" />
+        <block position="44,31,16" color="" orientation="7" />
+        <block position="43,30,16" color="" orientation="1" />
+        <block position="38,27,16" color="" orientation="0" />
+        <block position="39,28,16" color="" orientation="7" />
+        <block position="40,27,16" color="" orientation="7" />
+        <block position="39,26,16" color="" orientation="1" />
+        <block position="46,27,16" color="" orientation="0" />
+        <block position="47,28,16" color="" orientation="7" />
+        <block position="48,27,16" color="" orientation="7" />
+        <block position="47,26,16" color="" orientation="1" />
+        <block position="34,31,16" color="" orientation="0" />
+        <block position="35,32,16" color="" orientation="7" />
+        <block position="36,31,16" color="" orientation="7" />
+        <block position="35,30,16" color="" orientation="1" />
+        <block position="30,27,16" color="" orientation="0" />
+        <block position="31,28,16" color="" orientation="7" />
+        <block position="32,27,16" color="" orientation="7" />
+        <block position="31,26,16" color="" orientation="1" />
+        <block position="46,35,16" color="" orientation="0" />
+        <block position="47,36,16" color="" orientation="7" />
+        <block position="48,35,16" color="" orientation="7" />
+        <block position="47,34,16" color="" orientation="1" />
+        <block position="42,39,16" color="" orientation="0" />
+        <block position="43,40,16" color="" orientation="7" />
+        <block position="44,39,16" color="" orientation="7" />
+        <block position="43,38,16" color="" orientation="1" />
+        <block position="46,43,16" color="" orientation="0" />
+        <block position="47,44,16" color="" orientation="7" />
+        <block position="48,43,16" color="" orientation="7" />
+        <block position="47,42,16" color="" orientation="1" />
+        <block position="30,35,16" color="" orientation="0" />
+        <block position="31,36,16" color="" orientation="7" />
+        <block position="32,35,16" color="" orientation="7" />
+        <block position="31,34,16" color="" orientation="1" />
+        <block position="34,39,16" color="" orientation="0" />
+        <block position="35,40,16" color="" orientation="7" />
+        <block position="36,39,16" color="" orientation="7" />
+        <block position="35,38,16" color="" orientation="1" />
+        <block position="38,43,16" color="" orientation="0" />
+        <block position="39,44,16" color="" orientation="7" />
+        <block position="40,43,16" color="" orientation="7" />
+        <block position="39,42,16" color="" orientation="1" />
+        <block position="30,43,16" color="" orientation="0" />
+        <block position="31,44,16" color="" orientation="7" />
+        <block position="32,43,16" color="" orientation="7" />
+        <block position="31,42,16" color="" orientation="1" />
+        <block position="38,34,16" color="" orientation="5" />
+        <block position="42,30,16" color="" orientation="5" />
+        <block position="38,26,16" color="" orientation="5" />
+        <block position="46,26,16" color="" orientation="5" />
+        <block position="34,30,16" color="" orientation="5" />
+        <block position="30,26,16" color="" orientation="5" />
+        <block position="46,34,16" color="" orientation="5" />
+        <block position="42,38,16" color="" orientation="5" />
+        <block position="46,42,16" color="" orientation="5" />
+        <block position="30,34,16" color="" orientation="5" />
+        <block position="34,38,16" color="" orientation="5" />
+        <block position="38,42,16" color="" orientation="5" />
+        <block position="30,42,16" color="" orientation="5" />
+        <block position="38,36,16" color="" orientation="2" />
+        <block position="42,32,16" color="" orientation="2" />
+        <block position="38,28,16" color="" orientation="2" />
+        <block position="46,28,16" color="" orientation="2" />
+        <block position="34,32,16" color="" orientation="2" />
+        <block position="30,28,16" color="" orientation="2" />
+        <block position="46,36,16" color="" orientation="2" />
+        <block position="42,40,16" color="" orientation="2" />
+        <block position="46,44,16" color="" orientation="2" />
+        <block position="30,36,16" color="" orientation="2" />
+        <block position="34,40,16" color="" orientation="2" />
+        <block position="38,44,16" color="" orientation="2" />
+        <block position="30,44,16" color="" orientation="2" />
+        <block position="40,34,16" color="" orientation="4" />
+        <block position="44,30,16" color="" orientation="4" />
+        <block position="40,26,16" color="" orientation="4" />
+        <block position="48,26,16" color="" orientation="4" />
+        <block position="36,30,16" color="" orientation="4" />
+        <block position="32,26,16" color="" orientation="4" />
+        <block position="48,34,16" color="" orientation="4" />
+        <block position="44,38,16" color="" orientation="4" />
+        <block position="48,42,16" color="" orientation="4" />
+        <block position="32,34,16" color="" orientation="4" />
+        <block position="36,38,16" color="" orientation="4" />
+        <block position="40,42,16" color="" orientation="4" />
+        <block position="32,42,16" color="" orientation="4" />
+        <block position="40,36,16" color="" orientation="3" />
+        <block position="44,32,16" color="" orientation="3" />
+        <block position="40,28,16" color="" orientation="3" />
+        <block position="48,28,16" color="" orientation="3" />
+        <block position="36,32,16" color="" orientation="3" />
+        <block position="32,28,16" color="" orientation="3" />
+        <block position="48,36,16" color="" orientation="3" />
+        <block position="44,40,16" color="" orientation="3" />
+        <block position="48,44,16" color="" orientation="3" />
+        <block position="32,36,16" color="" orientation="3" />
+        <block position="36,40,16" color="" orientation="3" />
+        <block position="40,44,16" color="" orientation="3" />
+        <block position="32,44,16" color="" orientation="3" />
+        <block position="37,33,17" color="" orientation="0" />
+        <block position="41,29,17" color="" orientation="0" />
+        <block position="37,25,17" color="" orientation="0" />
+        <block position="45,25,17" color="" orientation="0" />
+        <block position="33,29,17" color="" orientation="0" />
+        <block position="29,25,17" color="" orientation="0" />
+        <block position="45,33,17" color="" orientation="0" />
+        <block position="41,37,17" color="" orientation="0" />
+        <block position="45,41,17" color="" orientation="0" />
+        <block position="29,33,17" color="" orientation="0" />
+        <block position="33,37,17" color="" orientation="0" />
+        <block position="37,41,17" color="" orientation="0" />
+        <block position="29,41,17" color="" orientation="0" />
+        <block position="37,36,17" color="" orientation="6" />
+        <block position="41,32,17" color="" orientation="6" />
+        <block position="37,28,17" color="" orientation="6" />
+        <block position="45,28,17" color="" orientation="6" />
+        <block position="33,32,17" color="" orientation="6" />
+        <block position="29,28,17" color="" orientation="6" />
+        <block position="45,36,17" color="" orientation="6" />
+        <block position="41,40,17" color="" orientation="6" />
+        <block position="45,44,17" color="" orientation="6" />
+        <block position="29,36,17" color="" orientation="6" />
+        <block position="33,40,17" color="" orientation="6" />
+        <block position="37,44,17" color="" orientation="6" />
+        <block position="29,44,17" color="" orientation="6" />
+        <block position="40,33,17" color="" orientation="0" />
+        <block position="44,29,17" color="" orientation="0" />
+        <block position="40,25,17" color="" orientation="0" />
+        <block position="48,25,17" color="" orientation="0" />
+        <block position="36,29,17" color="" orientation="0" />
+        <block position="32,25,17" color="" orientation="0" />
+        <block position="48,33,17" color="" orientation="0" />
+        <block position="44,37,17" color="" orientation="0" />
+        <block position="48,41,17" color="" orientation="0" />
+        <block position="32,33,17" color="" orientation="0" />
+        <block position="36,37,17" color="" orientation="0" />
+        <block position="40,41,17" color="" orientation="0" />
+        <block position="32,41,17" color="" orientation="0" />
+        <block position="40,36,17" color="" orientation="6" />
+        <block position="44,32,17" color="" orientation="6" />
+        <block position="40,28,17" color="" orientation="6" />
+        <block position="48,28,17" color="" orientation="6" />
+        <block position="36,32,17" color="" orientation="6" />
+        <block position="32,28,17" color="" orientation="6" />
+        <block position="48,36,17" color="" orientation="6" />
+        <block position="44,40,17" color="" orientation="6" />
+        <block position="48,44,17" color="" orientation="6" />
+        <block position="32,36,17" color="" orientation="6" />
+        <block position="36,40,17" color="" orientation="6" />
+        <block position="40,44,17" color="" orientation="6" />
+        <block position="32,44,17" color="" orientation="6" />
+        <block position="37,33,15" color="" orientation="7" />
+        <block position="41,29,15" color="" orientation="7" />
+        <block position="37,25,15" color="" orientation="7" />
+        <block position="45,25,15" color="" orientation="7" />
+        <block position="33,29,15" color="" orientation="7" />
+        <block position="29,25,15" color="" orientation="7" />
+        <block position="45,33,15" color="" orientation="7" />
+        <block position="41,37,15" color="" orientation="7" />
+        <block position="45,41,15" color="" orientation="7" />
+        <block position="29,33,15" color="" orientation="7" />
+        <block position="33,37,15" color="" orientation="7" />
+        <block position="37,41,15" color="" orientation="7" />
+        <block position="29,41,15" color="" orientation="7" />
+        <block position="37,36,15" color="" orientation="6" />
+        <block position="41,32,15" color="" orientation="6" />
+        <block position="37,28,15" color="" orientation="6" />
+        <block position="45,28,15" color="" orientation="6" />
+        <block position="33,32,15" color="" orientation="6" />
+        <block position="29,28,15" color="" orientation="6" />
+        <block position="45,36,15" color="" orientation="6" />
+        <block position="41,40,15" color="" orientation="6" />
+        <block position="45,44,15" color="" orientation="6" />
+        <block position="29,36,15" color="" orientation="6" />
+        <block position="33,40,15" color="" orientation="6" />
+        <block position="37,44,15" color="" orientation="6" />
+        <block position="29,44,15" color="" orientation="6" />
+        <block position="40,33,15" color="" orientation="1" />
+        <block position="44,29,15" color="" orientation="1" />
+        <block position="40,25,15" color="" orientation="1" />
+        <block position="48,25,15" color="" orientation="1" />
+        <block position="36,29,15" color="" orientation="1" />
+        <block position="32,25,15" color="" orientation="1" />
+        <block position="48,33,15" color="" orientation="1" />
+        <block position="44,37,15" color="" orientation="1" />
+        <block position="48,41,15" color="" orientation="1" />
+        <block position="32,33,15" color="" orientation="1" />
+        <block position="36,37,15" color="" orientation="1" />
+        <block position="40,41,15" color="" orientation="1" />
+        <block position="32,41,15" color="" orientation="1" />
+        <block position="40,36,15" color="" orientation="1" />
+        <block position="44,32,15" color="" orientation="1" />
+        <block position="40,28,15" color="" orientation="1" />
+        <block position="48,28,15" color="" orientation="1" />
+        <block position="36,32,15" color="" orientation="1" />
+        <block position="32,28,15" color="" orientation="1" />
+        <block position="48,36,15" color="" orientation="1" />
+        <block position="44,40,15" color="" orientation="1" />
+        <block position="48,44,15" color="" orientation="1" />
+        <block position="32,36,15" color="" orientation="1" />
+        <block position="36,40,15" color="" orientation="1" />
+        <block position="40,44,15" color="" orientation="1" />
+        <block position="32,44,15" color="" orientation="1" />
+        <block position="37,33,16" color="" orientation="9" />
+        <block position="41,29,16" color="" orientation="9" />
+        <block position="37,25,16" color="" orientation="9" />
+        <block position="45,25,16" color="" orientation="9" />
+        <block position="33,29,16" color="" orientation="9" />
+        <block position="29,25,16" color="" orientation="9" />
+        <block position="45,33,16" color="" orientation="9" />
+        <block position="41,37,16" color="" orientation="9" />
+        <block position="45,41,16" color="" orientation="9" />
+        <block position="29,33,16" color="" orientation="9" />
+        <block position="33,37,16" color="" orientation="9" />
+        <block position="37,41,16" color="" orientation="9" />
+        <block position="29,41,16" color="" orientation="9" />
+        <block position="37,37,16" color="" orientation="10" />
+        <block position="41,33,16" color="" orientation="10" />
+        <block position="37,29,16" color="" orientation="10" />
+        <block position="45,29,16" color="" orientation="10" />
+        <block position="33,33,16" color="" orientation="10" />
+        <block position="29,29,16" color="" orientation="10" />
+        <block position="45,37,16" color="" orientation="10" />
+        <block position="41,41,16" color="" orientation="10" />
+        <block position="45,45,16" color="" orientation="10" />
+        <block position="29,37,16" color="" orientation="10" />
+        <block position="33,41,16" color="" orientation="10" />
+        <block position="37,45,16" color="" orientation="10" />
+        <block position="29,45,16" color="" orientation="10" />
+        <block position="40,37,16" color="" orientation="0" />
+        <block position="44,33,16" color="" orientation="0" />
+        <block position="40,29,16" color="" orientation="0" />
+        <block position="48,29,16" color="" orientation="0" />
+        <block position="36,33,16" color="" orientation="0" />
+        <block position="32,29,16" color="" orientation="0" />
+        <block position="48,37,16" color="" orientation="0" />
+        <block position="44,41,16" color="" orientation="0" />
+        <block position="48,45,16" color="" orientation="0" />
+        <block position="32,37,16" color="" orientation="0" />
+        <block position="36,41,16" color="" orientation="0" />
+        <block position="40,45,16" color="" orientation="0" />
+        <block position="32,45,16" color="" orientation="0" />
+        <block position="40,33,16" color="" orientation="0" />
+        <block position="44,29,16" color="" orientation="0" />
+        <block position="40,25,16" color="" orientation="0" />
+        <block position="48,25,16" color="" orientation="0" />
+        <block position="36,29,16" color="" orientation="0" />
+        <block position="32,25,16" color="" orientation="0" />
+        <block position="48,33,16" color="" orientation="0" />
+        <block position="44,37,16" color="" orientation="0" />
+        <block position="48,41,16" color="" orientation="0" />
+        <block position="32,33,16" color="" orientation="0" />
+        <block position="36,37,16" color="" orientation="0" />
+        <block position="40,41,16" color="" orientation="0" />
+        <block position="32,41,16" color="" orientation="0" />
+        <block position="38,33,16" color="" orientation="7" />
+        <block position="42,29,16" color="" orientation="7" />
+        <block position="38,25,16" color="" orientation="7" />
+        <block position="46,25,16" color="" orientation="7" />
+        <block position="34,29,16" color="" orientation="7" />
+        <block position="30,25,16" color="" orientation="7" />
+        <block position="46,33,16" color="" orientation="7" />
+        <block position="42,37,16" color="" orientation="7" />
+        <block position="46,41,16" color="" orientation="7" />
+        <block position="30,33,16" color="" orientation="7" />
+        <block position="34,37,16" color="" orientation="7" />
+        <block position="38,41,16" color="" orientation="7" />
+        <block position="30,41,16" color="" orientation="7" />
+        <block position="37,36,16" color="" orientation="1" />
+        <block position="41,32,16" color="" orientation="1" />
+        <block position="37,28,16" color="" orientation="1" />
+        <block position="45,28,16" color="" orientation="1" />
+        <block position="33,32,16" color="" orientation="1" />
+        <block position="29,28,16" color="" orientation="1" />
+        <block position="45,36,16" color="" orientation="1" />
+        <block position="41,40,16" color="" orientation="1" />
+        <block position="45,44,16" color="" orientation="1" />
+        <block position="29,36,16" color="" orientation="1" />
+        <block position="33,40,16" color="" orientation="1" />
+        <block position="37,44,16" color="" orientation="1" />
+        <block position="29,44,16" color="" orientation="1" />
+        <block position="41,36,16" color="" orientation="0" />
+        <block position="45,32,16" color="" orientation="0" />
+        <block position="41,28,16" color="" orientation="0" />
+        <block position="49,28,16" color="" orientation="0" />
+        <block position="37,32,16" color="" orientation="0" />
+        <block position="33,28,16" color="" orientation="0" />
+        <block position="49,36,16" color="" orientation="0" />
+        <block position="45,40,16" color="" orientation="0" />
+        <block position="49,44,16" color="" orientation="0" />
+        <block position="33,36,16" color="" orientation="0" />
+        <block position="37,40,16" color="" orientation="0" />
+        <block position="41,44,16" color="" orientation="0" />
+        <block position="33,44,16" color="" orientation="0" />
+        <block position="41,34,16" color="" orientation="6" />
+        <block position="45,30,16" color="" orientation="6" />
+        <block position="41,26,16" color="" orientation="6" />
+        <block position="49,26,16" color="" orientation="6" />
+        <block position="37,30,16" color="" orientation="6" />
+        <block position="33,26,16" color="" orientation="6" />
+        <block position="49,34,16" color="" orientation="6" />
+        <block position="45,38,16" color="" orientation="6" />
+        <block position="49,42,16" color="" orientation="6" />
+        <block position="33,34,16" color="" orientation="6" />
+        <block position="37,38,16" color="" orientation="6" />
+        <block position="41,42,16" color="" orientation="6" />
+        <block position="33,42,16" color="" orientation="6" />
+        <block position="37,34,16" color="" orientation="7" />
+        <block position="41,30,16" color="" orientation="7" />
+        <block position="37,26,16" color="" orientation="7" />
+        <block position="45,26,16" color="" orientation="7" />
+        <block position="33,30,16" color="" orientation="7" />
+        <block position="29,26,16" color="" orientation="7" />
+        <block position="45,34,16" color="" orientation="7" />
+        <block position="41,38,16" color="" orientation="7" />
+        <block position="45,42,16" color="" orientation="7" />
+        <block position="29,34,16" color="" orientation="7" />
+        <block position="33,38,16" color="" orientation="7" />
+        <block position="37,42,16" color="" orientation="7" />
+        <block position="29,42,16" color="" orientation="7" />
+        <block position="38,37,16" color="" orientation="1" />
+        <block position="42,33,16" color="" orientation="1" />
+        <block position="38,29,16" color="" orientation="1" />
+        <block position="46,29,16" color="" orientation="1" />
+        <block position="34,33,16" color="" orientation="1" />
+        <block position="30,29,16" color="" orientation="1" />
+        <block position="46,37,16" color="" orientation="1" />
+        <block position="42,41,16" color="" orientation="1" />
+        <block position="46,45,16" color="" orientation="1" />
+        <block position="30,37,16" color="" orientation="1" />
+        <block position="34,41,16" color="" orientation="1" />
+        <block position="38,45,16" color="" orientation="1" />
+        <block position="30,45,16" color="" orientation="1" />
+    </blockList>
+    <targetList>
+        <target format="grid">
+            <cell position="50,44,16" color="0,255,255"/>
+        </target>
+    </targetList>
+</world>
