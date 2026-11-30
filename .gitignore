@@ -88,4 +88,12 @@ TAGS
 
 # CMake files
 applicationsSrc/*/cmake-build-debug/
-applicationsSrc/*/.idea/
+applicationsSrc/*/.idea/*.mp4
+*.mov
+*.zip
+*.tar.gz
+*.iso
+*.h5
+*.pth
+*.onnx
+large_data/

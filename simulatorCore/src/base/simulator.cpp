@@ -165,10 +165,12 @@ namespace BaseSimulator {
         OUTPUT << TermColor::LifecycleColor  << "Simulator destructor" << TermColor::Reset << endl;
 #endif
         delete xmlDoc;
+        delete xmlBlockListNode;
         if (ReplayExporter::isReplayEnabled())
             delete ReplayExporter::getInstance();
 
         deleteWorld();
+        deleteScheduler();
     }
 
     void Simulator::deleteSimulator() {
@@ -1223,6 +1225,7 @@ namespace BaseSimulator {
             }
         }
     }
+    bool firstStart = true;
 
     void Simulator::startSimulation() {
         // Connect all blocks – TODO: Check if needed to do it here (maybe all blocks are linked on addition)
@@ -1232,6 +1235,7 @@ namespace BaseSimulator {
         Scheduler *scheduler = getScheduler();
         //scheduler->sem_schedulerStart->post();
         scheduler->setState(Scheduler::NOTSTARTED);
+        cout << "Scheduler NOTSTARTED" << endl;
 
 
         // Start replay export if enabled
@@ -1246,7 +1250,11 @@ namespace BaseSimulator {
         if (scheduler->willAutoStart())
             scheduler->start(scheduler->getSchedulerMode());
         // Enter graphical main loop
-        GlutContext::mainLoop();
+        if (firstStart) {
+            firstStart = false;
+            GlutContext::mainLoop();
+            cout << "Exited main loop" << endl;
+        }
     }
 
     ruint Simulator::getRandomUint() {

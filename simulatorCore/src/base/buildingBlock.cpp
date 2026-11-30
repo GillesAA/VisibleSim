@@ -59,7 +59,6 @@ namespace BaseSimulator {
         //setDefaultHardwareParameters();
 
         blockCode = (BaseSimulator::BlockCode*)bcb(this);
-
         // Parse user configuration from configuration file, only performed once
         if (!userConfigHasBeenParsed) {
             userConfigHasBeenParsed = true;

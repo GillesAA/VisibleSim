@@ -16,7 +16,7 @@
 
 using namespace BaseSimulator::utils;
 
-const int ANIMATION_DELAY=40000;
+const int ANIMATION_DELAY=40000;//change to lower value for faster teleportation, but beware of potential synchronization issues with the scheduler and replay system
 const int COM_DELAY=0; //
 
 namespace BaseSimulator {

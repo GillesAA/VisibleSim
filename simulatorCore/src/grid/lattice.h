@@ -37,9 +37,9 @@ namespace BaseSimulator {
 
         class DoubleInsertionException : public VisibleSimException {
         public:
-            DoubleInsertionException(const Cell3DPosition& p) {
+            DoubleInsertionException(const Cell3DPosition& p, const BuildingBlock* bb) {
                 stringstream ss;
-                ss << "Trying to insert a block on non-empty cell at " << p << endl;
+                ss << "Trying to insert a block on non-empty cell at " << p << " By block: " << bb->blockId << endl;
                 m_msg = ss.str();
             }
         };

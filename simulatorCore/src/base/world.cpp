@@ -167,7 +167,7 @@ void World::linkNeighbors(const Cell3DPosition &pos) {
 
 void World::connectBlock(BuildingBlock *block, bool count) {
     Cell3DPosition pos = block->position;
-    //OUTPUT << "Connect Block " << block->blockId << " pos = " << pos << endl;
+    OUTPUT << "Connect Block " << block->blockId << " pos = " << pos << endl;
     lattice->insert(block, pos, count);
     linkBlock(pos);
     linkNeighbors(pos);

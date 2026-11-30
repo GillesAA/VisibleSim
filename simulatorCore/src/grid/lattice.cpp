@@ -72,7 +72,7 @@ void Lattice::insert(BuildingBlock* bb, const Cell3DPosition &p, bool count) {
     if (not isInGrid(p))
         throw OutOfLatticeInsertionException(p);
     else if (not isFree(p))
-        throw DoubleInsertionException(p);
+        throw DoubleInsertionException(p, bb);
     else {
         grid[index] = bb;
         if (count) nbModules++;

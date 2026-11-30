@@ -39,7 +39,7 @@ namespace Catoms3D {
                                             bool useSkewedFCCLattice) {
         simulator = new Catoms3DSimulator(argc, argv, bcb);
         ((Catoms3DSimulator *) simulator)->useSkewedFCCLattice = useSkewedFCCLattice;
-        cout << "createSimulator:" << int(((Catoms3DSimulator *) simulator)->useSkewedFCCLattice) << endl;
+        cout << "create3DCSimulator:" << int(((Catoms3DSimulator *) simulator)->useSkewedFCCLattice) << endl;
         simulator->parseConfiguration(argc, argv);
         simulator->startSimulation();
     }

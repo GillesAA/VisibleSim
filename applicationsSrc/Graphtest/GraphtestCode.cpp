@@ -33,7 +33,7 @@ Graphtest::Graphtest(Catoms3DBlock *host): Catoms3DBlockCode(host) {
 
 void Graphtest::startup() {
     // console << "start\n";
-    if (module->blockId == 26) {
+    if (module->blockId == 1) {
         if (!Graphtest::targetQueue.empty()) {
             currentTarget = Cell3DPosition(Graphtest::targetQueue.front()[0], Graphtest::targetQueue.front()[1], Graphtest::targetQueue.front()[2]);
             console << currentTarget << "\n";
