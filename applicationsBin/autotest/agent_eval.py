@@ -10,11 +10,11 @@ def mask_fn(env):
 
 def make_eval_env(max_steps=35):
     env = SimulatorEnv(
-        config_path="/home/gabdelah/Work/VisibleSim/applicationsBin/autotest/config.xml",
+        config_path="./config.xml",
         sim_command="./autotest -R -t",
-        output_dir="/home/gabdelah/Work/VisibleSim/applicationsBin/autotest/",
-        graph_path="/home/gabdelah/Work/VisibleSim/applicationsBin/autotest/graph_edges.txt",
-        orig_config_path="/home/gabdelah/Work/VisibleSim/applicationsBin/autotest/orig.xml"
+        output_dir="./",
+        graph_path="./graph_edges.txt",
+        orig_config_path="./orig.xml"
     )
     env = ActionMasker(env, mask_fn)
     env = Monitor(env, "./eval_logs")

@@ -177,8 +177,8 @@ void AutotestCode::start(Catoms3DBlock *host) {
     startServer();
     host->setColor(RED);
     currentPos = host->position;
-    moduleIDs = findModuleIDs("/home/gabdelah/Work/VisibleSim/applicationsSrc/autotest_v2/localrules.txt", currentPos);
-    motions = getMotionsFromFile("/home/gabdelah/Work/VisibleSim/applicationsSrc/autotest_v2/localrules.txt");
+    moduleIDs = findModuleIDs("../../applicationsSrc/autotest_v2/localrules.txt", currentPos);
+    motions = getMotionsFromFile("../../applicationsSrc/autotest_v2/localrules.txt");
     OUTPUT << "Restarting simulation" << "\n";
     func(currentPos, moduleIDs, motions);
 }
@@ -197,8 +197,8 @@ void AutotestCode::startup() {
         // moduleID = module->blockId;
         // pendingGoals = {Cell3DPosition(13, 5, 9), Cell3DPosition(13,6,6)};
         // OUTPUT << computeReward((Cell3DPosition(13,5,5))) << endl; // example usage of reward function
-        // moduleIDs = findModuleIDs("/home/gabdelah/Work/VisibleSim/applicationsSrc/autotest_v2/localrules.txt", currentPos);
-        // motions = getMotionsFromFile("/home/gabdelah/Work/VisibleSim/applicationsSrc/autotest_v2/localrules.txt");
+        // moduleIDs = findModuleIDs("../../applicationsSrc/autotest_v2/localrules.txt", currentPos);
+        // motions = getMotionsFromFile("../../applicationsSrc/autotest_v2/localrules.txt");
         // func(currentPos, moduleIDs, motions);
         // startServer();
         // simulationLoop();  // blocks forever

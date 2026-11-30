@@ -34,11 +34,11 @@ class RandomAgent:
 def run_random_agent():
     """Run a few episodes with the RandomAgent to test the environment loop."""
     env = SimulatorEnv(
-        config_path="/home/gabdelah/Work/VisibleSim/applicationsBin/autotest/config.xml",
+        config_path="./config.xml",
         sim_command="./autotest -R -t",
-        output_dir="/home/gabdelah/Work/VisibleSim/applicationsBin/autotest/",
-        graph_path="/home/gabdelah/Work/VisibleSim/applicationsBin/autotest/graph_edges.txt",
-        orig_config_path="/home/gabdelah/Work/VisibleSim/applicationsBin/autotest/orig.xml"
+        output_dir="./",
+        graph_path="./graph_edges.txt",
+        orig_config_path="./orig.xml"
     )
 
     # reset environment and get initial action space
@@ -78,11 +78,11 @@ def mask_fn(env):
 def train_ppo_agent():
     """Train a PPO agent in the environment."""
     env = SimulatorEnv(
-        config_path="/home/gabdelah/Work/VisibleSim/applicationsBin/autotest/config.xml",
+        config_path="./config.xml",
         sim_command="./autotest -R -t",
-        output_dir="/home/gabdelah/Work/VisibleSim/applicationsBin/autotest/",
-        graph_path="/home/gabdelah/Work/VisibleSim/applicationsBin/autotest/graph_edges.txt",
-        orig_config_path="/home/gabdelah/Work/VisibleSim/applicationsBin/autotest/orig.xml"
+        output_dir="./",
+        graph_path="./graph_edges.txt",
+        orig_config_path="./orig.xml"
     )
 
     log_dir = "./logs/"
